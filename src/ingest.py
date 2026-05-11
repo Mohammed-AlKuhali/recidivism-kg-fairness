@@ -70,7 +70,7 @@ def ingest(batch_size: int = 500) -> None:
             for start in range(0, len(rows), batch_size):
                 batch = rows[start : start + batch_size]
                 session.run(INGEST_CYPHER, rows=batch)
-                log.info("Ingested rows %d–%d", start, start + len(batch))
+                log.info("Ingested rows %d to %d", start, start + len(batch))
             # quick summary
             summary = session.run(
                 "MATCH (d:Defendant) RETURN count(d) AS defendants"

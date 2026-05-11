@@ -12,7 +12,7 @@ Why three predictors are compared
   priors_count >= 4. Included so the reader can see what "trivial" looks like
   alongside the other two.
 
-The Kleinberg–Chouldechova incompatibility (calibration vs equalised
+The Kleinberg / Chouldechova incompatibility (calibration vs equalised
 false-positive rates) is a mathematical result, not an opinion. This script
 surfaces it on real data rather than pretending the trade-off can be avoided.
 """
