@@ -1,0 +1,44 @@
+{
+  "kg_pred": {
+    "accuracy": 0.6966947504860661,
+    "selection_rate_overall": 0.4510693454309786,
+    "demographic_parity_difference_all": 0.8,
+    "equalized_odds_difference_all": 1.0,
+    "demographic_parity_difference_robust": 0.29157845579078456,
+    "equalized_odds_difference_robust": 0.29036121490849864,
+    "robust_groups": [
+      "African-American",
+      "Caucasian",
+      "Hispanic",
+      "Other"
+    ]
+  },
+  "compas_high_risk": {
+    "accuracy": 0.6578094620868438,
+    "selection_rate_overall": 0.2657161373946857,
+    "demographic_parity_difference_all": 0.5,
+    "equalized_odds_difference_all": 0.5117370892018779,
+    "demographic_parity_difference_robust": 0.28485367372353676,
+    "equalized_odds_difference_robust": 0.28951486697965567,
+    "robust_groups": [
+      "African-American",
+      "Caucasian",
+      "Hispanic",
+      "Other"
+    ]
+  },
+  "priors_baseline": {
+    "accuracy": 0.6487362281270252,
+    "selection_rate_overall": 0.2864549578742709,
+    "demographic_parity_difference_all": 0.39352428393524286,
+    "equalized_odds_difference_all": 0.5234741784037559,
+    "demographic_parity_difference_robust": 0.2935242839352429,
+    "equalized_odds_difference_robust": 0.2734741784037559,
+    "robust_groups": [
+      "African-American",
+      "Caucasian",
+      "Hispanic",
+      "Other"
+    ]
+  }
+}

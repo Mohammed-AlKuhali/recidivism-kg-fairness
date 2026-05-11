@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Data files (raw downloads; small derived results stay in results/)
+data/*.csv
+data/*.parquet
+!data/README.md
+
+# Neo4j local volumes (when run outside docker-compose)
+neo4j-data/
+neo4j-logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.local
